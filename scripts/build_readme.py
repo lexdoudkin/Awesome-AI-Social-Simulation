@@ -186,11 +186,18 @@ def build_readme() -> str:
     out: list[str] = []
 
     # Header
+    project_page = "https://zheng977.github.io/social-simulation/"
     out.extend(
         [
-            f"# {repo['title']} [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)",
+            (
+                f"# {repo['title']} "
+                "[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) "
+                f"[![Project Page](https://img.shields.io/badge/Project_Page-Visit-0969da)]({project_page})"
+            ),
             "",
             f"{repo['subtitle']} ({len(papers)} unique works.)",
+            "",
+            f"**Project Page**: [{project_page}]({project_page})",
             "",
             "Each paper is tagged with 1–3 contribution categories (`Training`, `Infra`, `Dataset`, `Evaluation`, `Domain`, `Failure`, `Survey`) based on its original paper and indexed independently under every category it contributes to.",
             "",

@@ -1,6 +1,8 @@
-# Awesome AI Social Simulation [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+# Awesome AI Social Simulation [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Project Page](https://img.shields.io/badge/Project_Page-Visit-0969da)](https://zheng977.github.io/social-simulation/)
 
 A curated, multi-label index of papers, open models, datasets, platforms, and benchmarks on AI social simulation. (189 unique works.)
+
+**Project Page**: [https://zheng977.github.io/social-simulation/](https://zheng977.github.io/social-simulation/)
 
 Each paper is tagged with 1–3 contribution categories (`Training`, `Infra`, `Dataset`, `Evaluation`, `Domain`, `Failure`, `Survey`) based on its original paper and indexed independently under every category it contributes to.
 
