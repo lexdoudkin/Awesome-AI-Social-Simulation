@@ -3076,3 +3076,17 @@
   paper: "https://arxiv.org/abs/2108.02755"
   code: "https://github.com/salesforce/ai-economist"
   github_repo: "salesforce/ai-economist"
+
+- id: "synthetic-research-index-2026"
+  title: "Synthetic Research Index: Public Registry of Synthetic Research and Persona-Simulation Tools"
+  affiliation: "Synthetic Research Index (founded and funded by Minds, disclosed)"
+  authors: "Synthetic Research Index editors"
+  venue: "Website"
+  year: 2026
+  date: "2026-12"
+  categories: ["evaluation/population-distribution"]
+  contributions:
+    - "**Registry**: Records, per synthetic research or persona-simulation tool, which of six evidence checks are established from public sources (claim documented, artifact available, method reviewed, independently reproduced, human-reference validation, limitations disclosed)."
+    - "**Protocol**: Publishes an open benchmark protocol (OSRB-001) and a reviewed research feed. Founded and funded by Minds, which is recused from reviewing its own record."
+  takeaway: "Public registry of synthetic research and persona-simulation tools with six source-linked evidence checks, a reviewed research feed and an open benchmark protocol (OSRB-001). Founded and funded by Minds (disclosed)."
+  project: "https://syntheticresearchindex.org"
